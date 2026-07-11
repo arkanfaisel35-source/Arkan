@@ -1,0 +1,8 @@
+{
+  "name": "نظام مطاعم",
+  "description": "لوحة تحكم تفاعلية لإدارة الحجوزات، الطلبات الفورية، قائمة الطعام، والتحليلات والمبيعات في الوقت الفعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
